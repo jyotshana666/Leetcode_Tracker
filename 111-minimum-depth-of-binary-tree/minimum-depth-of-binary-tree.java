@@ -19,6 +19,8 @@ class Solution {
             return 0;
         }
 
+        if(root.left == null && root.right == null) return 1;
+
         if(root.left == null) {
             return 1 + minDepth(root.right);
         }
